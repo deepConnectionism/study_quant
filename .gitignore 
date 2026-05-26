@@ -1,0 +1,44 @@
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+env/
+.env/
+.venv/
+
+# 数据文件
+*.csv
+*.xlsx
+*.json
+data/
+
+# 图片文件
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# 日志文件
+*.log
+logs/
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# Python 包相关
+*.egg-info/
+dist/
+build/
